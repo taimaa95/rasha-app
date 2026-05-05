@@ -1,0 +1,21 @@
+{
+  "short_name": "Rasha",
+  "name": "Thinking of Rasha",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#c97ba0",
+  "background_color": "#fff9fb"
+}
